@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal portfolio of Bernard John J. Futolan, Computer Science student and aspiring Software Engineer.">
+  <meta name="theme-color" content="#F8F7F3">
+  <title>Bernard John J. Futolan | Personal Portfolio</title>
+  <!-- Google Fonts are optional. The site uses local serif/sans-serif fallbacks offline. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Sticky site header: each navigation link points to a section ID below. -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Bernard Futolan home">BJ<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About Me</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#hobbies">Hobbies</a>
+        <a class="nav-link" href="#achievements">Achievements</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Toggle light and dark mode">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HOME / HERO -->
+    <section class="hero section-pad" id="home">
+      <div class="hero-grid container">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> PERSONAL PORTFOLIO • 2026</p>
+          <p class="hero-kicker">Hello, I'm</p>
+          <h1>BERNARD JOHN<br><span>J. FUTOLAN</span></h1>
+          <p class="hero-subtitle">Computer Science Student <span>|</span> Aspiring Software Engineer</p>
+          <p class="typed-line"><span class="typed-prefix">A little about me:</span> <strong id="typedText">Computer Science Student</strong><span class="typing-cursor">|</span></p>
+          <p class="hero-welcome">Welcome to my personal portfolio! I'm Bernard John J. Futolan, a Computer Science student from Norala, South Cotabato. This website is a little introduction to who I am, my educational journey, my skills, achievements, and the things I enjoy. Feel free to explore and get to know me better!</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#about">Explore My Profile <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline" href="#contact">Contact Me</a>
+          </div>
+          <div class="hero-note"><span class="note-line"></span><span>Learning today. Building tomorrow.</span></div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-photo-wrap">
+            <div class="photo-label">STUDENT / DEVELOPER IN PROGRESS</div>
+            <!-- Your provided portrait is used as-is. object-position keeps the full face in frame. -->
+            <img class="hero-photo" src="images/01_profile_formal_portrait.png" alt="Formal portrait of Bernard John J. Futolan">
+            <span class="photo-index">01 — 04</span>
+          </div>
+          <div class="code-card" aria-label="Decorative Python code window">
+            <div class="code-top"><span class="code-dots"><i></i><i></i><i></i></span><span>about_bernard.py</span><span class="code-status">●</span></div>
+            <pre><code><span class="code-purple">profile</span> = {
+  <span class="code-green">"name"</span>: <span class="code-yellow">"Bernard Futolan"</span>,
+  <span class="code-green">"school"</span>: <span class="code-yellow">"SKSU"</span>,
+  <span class="code-green">"goal"</span>: <span class="code-yellow">"Software Engineer"</span>,
+  <span class="code-green">"mindset"</span>: <span class="code-yellow">"Always learning"</span>
+}</code></pre>
+            <div class="code-bottom"><span>python</span><span>● ready to learn</span></div>
+          </div>
+          <span class="hero-orbit orbit-one"></span><span class="hero-orbit orbit-two"></span>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 07</span></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section section-about section-pad" id="about">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">01 — THE PERSON BEHIND THE CODE</p><h2>A Little About <em>Me</em></h2><p class="section-lead">A little context about my story, values, and the direction I'm working toward.</p></div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>I'm Bernard, an 18-year-old Computer Science student from Norala, South Cotabato. I consider myself a relaxed and easygoing person who can adapt to different situations. Being the eldest in a family of seven has taught me to become responsible, independent, and understanding of life's challenges. Growing up in a financially challenged family has motivated me to work hard and appreciate every opportunity to learn and improve. Despite the difficulties, I continue to pursue my dreams. My biggest ambition is to become a Software Engineer, and I see every learning experience as another step toward achieving that goal.</p>
+            <div class="about-quote"><span>“</span><p>Every learning experience is another step toward the future I want to build.</p></div>
+            <div class="photo-placeholder about-art">
+              <div class="placeholder-art" aria-hidden="true"><span class="art-sun"></span><span class="art-hill hill-a"></span><span class="art-hill hill-b"></span><span class="art-window">BJ.</span></div>
+              <div class="placeholder-caption"><strong>Add your photo here</strong><span>ABOUT / PERSONAL MOMENT</span></div>
+              <!-- To use a real image: uncomment the next line and replace the filename. Keep it inside images/. -->
+              <!-- <img class="swap-photo" src="images/about-photo.jpg" alt="Bernard during a personal moment"> -->
+            </div>
+          </div>
+          <div class="info-grid reveal">
+            <article class="info-card"><span class="info-number">01</span><h3>Age</h3><p>18</p></article>
+            <article class="info-card"><span class="info-number">02</span><h3>Location</h3><p>Norala, South Cotabato</p></article>
+            <article class="info-card"><span class="info-number">03</span><h3>Current Status</h3><p>College Student</p></article>
+            <article class="info-card"><span class="info-number">04</span><h3>Career Goal</h3><p>Software Engineer</p></article>
+            <article class="info-card"><span class="info-number">05</span><h3>Personality</h3><p>Relaxed, easygoing, flexible, handles deadlines without much stress</p></article>
+            <article class="info-card"><span class="info-number">06</span><h3>Family</h3><p>Eldest in a family of seven</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION TIMELINE -->
+    <section class="section section-education section-pad" id="education">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">02 — WHERE I'VE LEARNED</p><h2>My Educational <em>Journey</em></h2><p class="section-lead">Each school has been part of my growth, shaping the student and person I am today.</p></div>
+        <div class="timeline" id="timeline">
+          <div class="timeline-line"><span class="timeline-fill" id="timelineFill"></span></div>
+          <article class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-card"><div class="timeline-icon"><img src="icons/school.svg" alt="" aria-hidden="true"></div><div><p class="timeline-type">ELEMENTARY EDUCATION</p><h3>Tomas V. Balayon Sr. Elementary School</h3><p>Elementary Education</p><span class="achievement-tag">✦ Grade 6 Valedictorian</span></div><span class="timeline-count">01</span></div></article>
+          <article class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-card"><div class="timeline-icon"><img src="icons/graduation-cap.svg" alt="" aria-hidden="true"></div><div><p class="timeline-type">JUNIOR HIGH SCHOOL</p><h3>Norala National High School</h3><p>Junior High School</p><span class="achievement-tag">✦ With High Honors</span></div><span class="timeline-count">02</span></div></article>
+          <article class="timeline-item reveal"><span class="timeline-dot"></span><div class="timeline-card"><div class="timeline-icon"><img src="icons/graduation-cap.svg" alt="" aria-hidden="true"></div><div><p class="timeline-type">SENIOR HIGH SCHOOL</p><h3>Norala National High School</h3><p>Senior High School</p><span class="achievement-tag">✦ With High Honors from Grade 9 to Grade 12</span></div><span class="timeline-count">03</span></div></article>
+          <article class="timeline-item current reveal"><span class="timeline-dot"></span><div class="timeline-card"><div class="timeline-icon"><img src="icons/school.svg" alt="" aria-hidden="true"></div><div><p class="timeline-type">COLLEGE</p><h3>Sultan Kudarat State University</h3><p>Bachelor of Science in Computer Science</p><span class="current-badge"><span></span> Currently Studying</span></div><span class="timeline-count">04</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-skills section-pad" id="skills">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">03 — WHAT I'M DEVELOPING</p><h2>My Skills and <em>Abilities</em></h2><p class="section-lead">I believe skills grow through practice, patience, and the willingness to keep learning.</p></div>
+        <div class="skills-group"><div class="group-heading reveal"><span class="group-mark">A</span><div><p class="eyebrow">THE FOUNDATIONS</p><h3>Technical Skills</h3></div><span class="group-note">IN PROGRESS</span></div>
+          <div class="skills-grid two-col">
+            <article class="skill-card reveal"><div class="skill-icon"><img src="icons/python.svg" alt="" aria-hidden="true"></div><div class="skill-meta"><span>01 / TECHNICAL</span><span class="level">Level: Learning</span></div><h4>Basic Python</h4><p>Familiar with fundamentals and basic programming concepts.</p><div class="skill-foot"><span>Practice makes progress</span><span>↗</span></div></article>
+            <article class="skill-card reveal"><div class="skill-icon"><img src="icons/code.svg" alt="" aria-hidden="true"></div><div class="skill-meta"><span>02 / TECHNICAL</span><span class="level">Level: Learning</span></div><h4>Basic Programming</h4><p>Developing knowledge of logic, syntax, and problem-solving.</p><div class="skill-foot"><span>Building the basics</span><span>↗</span></div></article>
+          </div>
+        </div>
+        <div class="skills-group personal-group"><div class="group-heading reveal"><span class="group-mark">B</span><div><p class="eyebrow">HOW I WORK WITH OTHERS</p><h3>Personal Skills</h3></div><span class="group-note">GROWING DAILY</span></div>
+          <div class="skills-grid four-col">
+            <article class="skill-card personal-card reveal"><div class="skill-icon"><img src="icons/adaptability.svg" alt="" aria-hidden="true"></div><div class="skill-meta"><span>01</span><span class="level">Level: Growing</span></div><h4>Adaptability</h4><p>Adjusts to different situations and learning environments.</p></article>
+            <article class="skill-card personal-card reveal"><div class="skill-icon"><img src="icons/problem-solving.svg" alt="" aria-hidden="true"></div><div class="skill-meta"><span>02</span><span class="level">Level: Growing</span></div><h4>Problem-Solving</h4><p>Analyzes challenges and finds possible solutions.</p></article>
+            <article class="skill-card personal-card reveal"><div class="skill-icon"><img src="icons/teamwork.svg" alt="" aria-hidden="true"></div><div class="skill-meta"><span>03</span><span class="level">Level: Growing</span></div><h4>Teamwork</h4><p>Cooperates with others toward shared goals.</p></article>
+            <article class="skill-card personal-card reveal"><div class="skill-icon"><img src="icons/time-management.svg" alt="" aria-hidden="true"></div><div class="skill-meta"><span>04</span><span class="level">Level: Growing</span></div><h4>Time Management</h4><p>Developing the ability to organize tasks and manage responsibilities.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-band" aria-label="Python, Curious, Adaptable, Teamwork, Eldest, Dreamer"><div class="marquee-track"><span>Python <b>✳</b> Curious <b>✳</b> Adaptable <b>✳</b> Teamwork <b>✳</b> Eldest <b>✳</b> Dreamer <b>✳</b></span><span aria-hidden="true">Python <b>✳</b> Curious <b>✳</b> Adaptable <b>✳</b> Teamwork <b>✳</b> Eldest <b>✳</b> Dreamer <b>✳</b></span></div></div>
+
+    <!-- HOBBIES -->
+    <section class="section section-hobbies section-pad" id="hobbies">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">04 — OUTSIDE THE CLASSROOM</p><h2>Things I <em>Enjoy</em></h2><p class="section-lead">The little things that help me recharge, have fun, and find inspiration.</p></div>
+        <div class="hobby-grid">
+          <article class="hobby-card music-card reveal"><div class="hobby-art music-art" aria-hidden="true"><div class="music-disc"><span></span></div><div class="sound-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="art-caption">SIDE A / PLAY</span></div><div class="hobby-content"><span class="hobby-number">01 / LISTEN</span><h3>Listening to Music</h3><p>Music helps me relax, enjoy my free time, and improve my mood. It is one of the simple things I enjoy whenever I need to take a break.</p></div></article>
+          <article class="hobby-card games-card reveal"><div class="hobby-art game-art" aria-hidden="true"><div class="controller"><span class="dpad"></span><span class="game-button button-x"></span><span class="game-button button-y"></span><span class="game-button button-a"></span><span class="game-button button-b"></span><span class="controller-center"></span></div><span class="pixel-spark spark-one">✦</span><span class="pixel-spark spark-two">+</span><span class="art-caption">PLAYER 01 / READY</span></div><div class="hobby-content"><span class="hobby-number">02 / PLAY</span><h3>Playing Online Games</h3><p>I enjoy playing online games for entertainment, challenging myself, and connecting with other players.</p></div></article>
+          <article class="hobby-card movies-card reveal"><div class="hobby-art movie-art" aria-hidden="true"><div class="film-frame"><div class="film-holes"></div><div class="clapper"><span></span><span></span><span></span></div><div class="film-screen"><i></i><b>SCENE 01</b></div><div class="film-holes"></div></div><span class="art-caption">NOW SHOWING / STORIES</span></div><div class="hobby-content"><span class="hobby-number">03 / WATCH</span><h3>Watching Movies</h3><p>I enjoy watching movies because they allow me to explore different stories, characters, and experiences.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="section section-achievements section-pad" id="achievements">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">05 — MOMENTS I'M PROUD OF</p><h2>Milestones and <em>Achievements</em></h2><p class="section-lead">These milestones remind me what consistent effort can make possible.</p></div>
+        <div class="achievement-layout">
+          <div class="achievement-list">
+            <article class="achievement-card reveal"><div class="medal-icon"><img src="icons/medal.svg" alt="" aria-hidden="true"></div><div><span class="achievement-overline">ACADEMIC MILESTONE / 01</span><h3>Grade 6 Valedictorian</h3><p>One of my memorable academic achievements was graduating as the Grade 6 Valedictorian at Tomas V. Balayon Sr. Elementary School.</p></div><span class="achievement-arrow">↗</span></article>
+            <article class="achievement-card reveal"><div class="medal-icon"><img src="icons/medal.svg" alt="" aria-hidden="true"></div><div><span class="achievement-overline">ACADEMIC MILESTONE / 02</span><h3>With High Honors <span class="grade-count" data-count="9">9</span>–<span class="grade-count" data-count="12">12</span></h3><p>I consistently worked hard throughout my junior and senior high school years, earning With High Honors recognition from Grade 9 to Grade 12.</p></div><span class="achievement-arrow">↗</span></article>
+          </div>
+          <div class="photo-placeholder achievement-art reveal">
+            <div class="achievement-illustration" aria-hidden="true"><div class="laurel laurel-left">❧</div><div class="achievement-seal"><span>EFFORT</span><strong>✦</strong><small>OVER TIME</small></div><div class="laurel laurel-right">❧</div><div class="illustration-lines"></div></div>
+            <div class="placeholder-caption"><strong>Add your photo here</strong><span>ACHIEVEMENTS / SCHOOL MEMORY</span></div>
+            <!-- To use a real image: uncomment the next line and replace the filename. -->
+            <!-- <img class="swap-photo" src="images/achievement-photo.jpg" alt="Bernard celebrating an academic achievement"> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-contact section-pad" id="contact">
+      <div class="container contact-container">
+        <div class="section-heading reveal"><p class="eyebrow">06 — START A CONVERSATION</p><h2>Let's <em>Connect</em></h2><p class="section-lead">Good things can start with a simple hello.</p></div>
+        <div class="contact-panel reveal">
+          <div class="contact-main"><p class="contact-overline">GET IN TOUCH</p><h3>Have a thought,<br>idea, or opportunity?</h3><p>Thank you for taking the time to visit my portfolio. I'm always open to learning, connecting with others, and discovering new opportunities. Feel free to reach out!</p></div>
+          <div class="contact-details">
+            <div class="contact-item"><span class="contact-icon"><img src="icons/email.svg" alt="" aria-hidden="true"></span><div><span>EMAIL</span><a href="mailto:bernardjohnfutolan@sksu.edu.ph">bernardjohnfutolan@sksu.edu.ph</a></div><span class="contact-arrow">↗</span></div>
+            <div class="contact-item"><span class="contact-icon"><img src="icons/facebook.svg" alt="" aria-hidden="true"></span><div><span>FACEBOOK</span><a href="#" target="_blank" rel="noopener noreferrer">Bernard John</a></div><span class="contact-arrow">↗</span></div>
+            <!-- FACEBOOK LINK: Replace href="#" above with your real Facebook profile URL. -->
+            <div class="contact-name">Bernard John J. Futolan</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer repeats useful navigation and contact information. -->
+  <footer class="site-footer">
+    <div class="container footer-top"><a class="footer-brand" href="#home">BJ<span>.</span></a><p>Bernard John J. Futolan<br><span>Computer Science Student</span></p><div class="footer-links"><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div><a class="footer-email" href="mailto:bernardjohnfutolan@sksu.edu.ph">bernardjohnfutolan@sksu.edu.ph ↗</a></div>
+    <div class="container footer-bottom"><span>© 2026 Bernard John J. Futolan. All Rights Reserved.</span><a href="#top">BACK TO TOP ↑</a></div>
+  </footer>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
